@@ -1,0 +1,8 @@
+{
+    "delivered_item_revenue": 13221498.11,
+    "delivered_freight_revenue": 2198275.6399999997,
+    "delivered_gross_order_value": 15419773.75,
+    "delivered_payment_total": 15422461.77,
+    "payment_minus_gross_order_value": 2831.47999999996,
+    "orders_with_payment_difference_over_0_01": 383
+}

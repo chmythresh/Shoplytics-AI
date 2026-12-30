@@ -1,0 +1,3 @@
+target,customer_count,percentage,class_name
+0,73806,97.98990971853425,No repeat purchase within 90 days
+1,1514,2.010090281465746,Repeat purchase within 90 days

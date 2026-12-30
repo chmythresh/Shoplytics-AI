@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+statsmodels
+joblib
+sqlalchemy
+pymysql
+jupyter
+ipykernel
+python-dotenv

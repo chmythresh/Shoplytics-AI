@@ -1,0 +1,52 @@
+{
+    "snapshot_date": "2018-08-30 15:00:37",
+    "customers_analyzed": 93358,
+    "unique_customer_ids": 93358,
+    "duplicate_customer_rows": 0,
+    "repeat_customers": 2801,
+    "repeat_customer_percentage": 3.0002784978255748,
+    "frequency_scoring": {
+        "1_order": 1,
+        "2_orders": 2,
+        "3_orders": 3,
+        "4_to_5_orders": 4,
+        "6_or_more_orders": 5
+    },
+    "segments": {
+        "Need Attention": {
+            "customers": 36910,
+            "percentage": 39.53597977677328,
+            "revenue": 5954646.93
+        },
+        "Hibernating": {
+            "customers": 36228,
+            "percentage": 38.805458557381264,
+            "revenue": 5864062.96
+        },
+        "New Customers": {
+            "customers": 18106,
+            "percentage": 19.394160114826793,
+            "revenue": 2956878.1
+        },
+        "Potential Loyalists": {
+            "customers": 1087,
+            "percentage": 1.1643351399987145,
+            "revenue": 321981.48
+        },
+        "At Risk": {
+            "customers": 988,
+            "percentage": 1.0582917371837444,
+            "revenue": 288737.06
+        },
+        "Champions": {
+            "customers": 33,
+            "percentage": 0.035347800938323445,
+            "revenue": 28534.2
+        },
+        "Loyal Customers": {
+            "customers": 6,
+            "percentage": 0.00642687289787699,
+            "revenue": 4933.0199999999995
+        }
+    }
+}

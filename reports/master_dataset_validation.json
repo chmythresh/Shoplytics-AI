@@ -1,0 +1,14 @@
+{
+    "source_orders": 99441,
+    "master_rows": 99441,
+    "unique_order_ids": 99441,
+    "item_level_rows": 112650,
+    "orders_without_items": 775,
+    "orders_without_payment_records": 1,
+    "orders_without_review_records": 768,
+    "item_revenue": 13591643.7,
+    "freight_revenue": 2251909.54,
+    "gross_order_value": 15843553.24,
+    "payment_total": 16008872.120000001,
+    "master_order_id_unique": true
+}

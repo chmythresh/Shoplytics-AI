@@ -1,0 +1,46 @@
+{
+    "analysis": "Chronological Train-Test Split",
+    "method": "80/20 chronological split",
+    "split_timestamp": "2018-03-21T20:18:05",
+    "total_customers": 75320,
+    "training": {
+        "total": 60256,
+        "positive": 1271,
+        "negative": 58985,
+        "positive_percentage": 2.1093335103558153,
+        "negative_percentage": 97.89066648964419,
+        "start": "2016-09-15T12:16:38",
+        "end": "2018-03-21T20:09:23"
+    },
+    "testing": {
+        "total": 15064,
+        "positive": 243,
+        "negative": 14821,
+        "positive_percentage": 1.6131173659054698,
+        "negative_percentage": 98.38688263409453,
+        "start": "2018-03-21T20:18:05",
+        "end": "2018-05-31T14:38:55"
+    },
+    "feature_count": 15,
+    "features": [
+        "customer_state",
+        "first_order_purchase_hour",
+        "first_order_purchase_day_of_week",
+        "first_order_purchase_month",
+        "first_order_is_weekend",
+        "first_order_item_count",
+        "first_order_unique_products",
+        "first_order_unique_sellers",
+        "first_order_category_count",
+        "first_order_item_revenue",
+        "first_order_freight_revenue",
+        "first_order_gross_order_value",
+        "first_order_payment_total",
+        "first_order_payment_record_count",
+        "first_order_payment_type_count"
+    ],
+    "target": "repeat_within_90d",
+    "customer_overlap": 0,
+    "chronological_order_valid": true,
+    "preprocessing": "Not fitted yet. Must be fitted using training data only."
+}
