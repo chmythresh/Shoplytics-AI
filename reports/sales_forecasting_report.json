@@ -1,0 +1,79 @@
+{
+    "analysis": "Monthly Sales Forecasting",
+    "target": "Delivered Gross Order Value",
+    "currency": "BRL (R$)",
+    "total_months": 24,
+    "training_months": 18,
+    "testing_months": 6,
+    "start_month": "2016-09",
+    "end_month": "2018-08",
+    "zero_sales_months": 1,
+    "selected_arima_order": [
+        1,
+        1,
+        0
+    ],
+    "baseline_mae": 101753.0733333333,
+    "baseline_rmse": 118569.95087286066,
+    "baseline_wape_percentage": 9.528141808303038,
+    "best_arima_mae": 71595.31434141113,
+    "model_comparison": [
+        {
+            "model": "ARIMA(1, 1, 0)",
+            "MAE": 71595.31434141113,
+            "RMSE": 89752.66766559669,
+            "WAPE_percentage": 6.704173992074648
+        },
+        {
+            "model": "ARIMA(0, 1, 1)",
+            "MAE": 85930.45763264113,
+            "RMSE": 105305.21765880844,
+            "WAPE_percentage": 8.046514558769244
+        },
+        {
+            "model": "ARIMA(1, 1, 1)",
+            "MAE": 274140.8631629325,
+            "RMSE": 294235.6654279601,
+            "WAPE_percentage": 25.670507377307267
+        },
+        {
+            "model": "ARIMA(1, 0, 0)",
+            "MAE": 250736.9846157923,
+            "RMSE": 252673.83455102716,
+            "WAPE_percentage": 23.4789718653435
+        },
+        {
+            "model": "ARIMA(0, 1, 0)",
+            "MAE": 101753.0733333333,
+            "RMSE": 118569.95087286066,
+            "WAPE_percentage": 9.528141808303038
+        },
+        {
+            "model": "Naive Baseline",
+            "MAE": 101753.0733333333,
+            "RMSE": 118569.95087286066,
+            "WAPE_percentage": 9.528141808303038
+        }
+    ],
+    "forecast_horizon_months": 3,
+    "forecast_values": [
+        {
+            "month": "2018-09",
+            "gross_order_value": 1002943.0314912618
+        },
+        {
+            "month": "2018-10",
+            "gross_order_value": 995745.9037866759
+        },
+        {
+            "month": "2018-11",
+            "gross_order_value": 998714.0709509994
+        }
+    ],
+    "limitations": [
+        "Only 24 calendar months of historical data are available.",
+        "The test set contains six months.",
+        "Model selection on the test period makes performance estimates exploratory.",
+        "Future forecasts are extrapolations, not guaranteed outcomes."
+    ]
+}

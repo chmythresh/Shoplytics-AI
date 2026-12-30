@@ -1,0 +1,73 @@
+{
+    "analysis": "90-Day Repeat Purchase Prediction Dataset",
+    "prediction_target": "At least one subsequent delivered order within 90 days after the first delivered order purchase timestamp.",
+    "observation_end": "2018-08-29T15:00:37",
+    "eligibility_cutoff": "2018-05-31T15:00:37",
+    "prediction_horizon_days": 90,
+    "total_delivered_orders": 96478,
+    "all_unique_customers": 93358,
+    "eligible_customer_snapshots": 75320,
+    "excluded_incomplete_windows": 18038,
+    "positive_customers": 1514,
+    "negative_customers": 73806,
+    "positive_rate_percentage": 2.010090281465746,
+    "negative_rate_percentage": 97.98990971853425,
+    "class_imbalance_ratio_negative_to_positive": 48.75,
+    "unique_customer_snapshots": 75320,
+    "duplicate_customer_snapshots": 0,
+    "missing_feature_values": {
+        "customer_state": 0,
+        "first_order_purchase_hour": 0,
+        "first_order_purchase_day_of_week": 0,
+        "first_order_purchase_month": 0,
+        "first_order_is_weekend": 0,
+        "first_order_item_count": 0,
+        "first_order_unique_products": 0,
+        "first_order_unique_sellers": 0,
+        "first_order_category_count": 0,
+        "first_order_item_revenue": 0,
+        "first_order_freight_revenue": 0,
+        "first_order_gross_order_value": 0,
+        "first_order_payment_total": 1,
+        "first_order_payment_record_count": 1,
+        "first_order_payment_type_count": 1
+    },
+    "model_feature_columns": [
+        "customer_state",
+        "first_order_purchase_hour",
+        "first_order_purchase_day_of_week",
+        "first_order_purchase_month",
+        "first_order_is_weekend",
+        "first_order_item_count",
+        "first_order_unique_products",
+        "first_order_unique_sellers",
+        "first_order_category_count",
+        "first_order_item_revenue",
+        "first_order_freight_revenue",
+        "first_order_gross_order_value",
+        "first_order_payment_total",
+        "first_order_payment_record_count",
+        "first_order_payment_type_count"
+    ],
+    "identifier_columns_excluded_from_model": [
+        "customer_unique_id",
+        "first_order_id"
+    ],
+    "timestamp_columns_excluded_from_model": [
+        "snapshot_timestamp",
+        "prediction_window_end"
+    ],
+    "methodology": [
+        "One snapshot per customer, based on their first delivered order.",
+        "Only information from the first order is used as a feature.",
+        "A positive label requires a later delivered order within 90 days.",
+        "Customers without a complete 90-day observation window are excluded.",
+        "Customer and order identifiers are retained for traceability, not model training."
+    ],
+    "limitations": [
+        "The dataset covers historical Brazilian e-commerce activity.",
+        "The target measures repeat purchase within 90 days, not permanent churn.",
+        "The positive class may be small and require careful evaluation.",
+        "Historical customer behaviour may not represent current market behaviour."
+    ]
+}

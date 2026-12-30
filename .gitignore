@@ -1,10 +1,20 @@
-.venv/
+﻿.venv/
 __pycache__/
 .env
 .ipynb_checkpoints/
 *.pyc
-data/raw/*.csv
-data/processed/*.csv
-data/processed/*.parquet
 .vscode/
 .idea/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Customer-level exports containing identifiers
+reports/repeat_purchase_final_test_evaluation.csv
+reports/repeat_purchase_test_predictions.csv
+reports/time_to_second_purchase.csv
+
+# Unnecessary experimental model artifacts
+models/repeat_purchase_random_forest.joblib
+models/repeat_purchase_validation_logistic.joblib

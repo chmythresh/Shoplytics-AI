@@ -1,0 +1,8 @@
+{
+    "delivered_orders_with_delivery_dates": 96470,
+    "valid_nonnegative_delivery_duration_orders": 96470,
+    "average_delivery_days": 12.558217098051976,
+    "median_delivery_days": 10.217476851851853,
+    "delivered_after_estimated_date": 7826,
+    "delivered_on_or_before_estimated_date": 88644
+}

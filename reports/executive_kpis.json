@@ -1,0 +1,11 @@
+{
+    "total_orders_all_statuses": 99441,
+    "delivered_orders": 96478,
+    "delivered_unique_customers": 93358,
+    "delivered_item_revenue": 13221498.11,
+    "delivered_freight_revenue": 2198275.6399999997,
+    "delivered_gross_order_value": 15419773.75,
+    "delivered_average_order_value": 159.82683876116835,
+    "average_items_per_delivered_order": 1.1421982213561641,
+    "average_delivered_order_review_score": 4.156186520855942
+}

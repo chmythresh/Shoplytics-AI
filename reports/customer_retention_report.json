@@ -1,0 +1,32 @@
+{
+    "analysis": "Customer Retention and Cohort Analysis",
+    "observation_start": "2016-09-15",
+    "observation_end": "2018-08-29",
+    "delivered_orders": 96478,
+    "unique_customers": 93358,
+    "repeat_customers": 2801,
+    "one_time_customers": 90557,
+    "repeat_customer_rate_percentage": 3.0002784978255748,
+    "average_days_to_second_purchase": 81.20668461247305,
+    "median_days_to_second_purchase": 28.980196759259258,
+    "retention_milestones": {
+        "month_1_retention_percentage": 0.4841807454773378,
+        "month_3_retention_percentage": 0.25558084741024717,
+        "month_6_retention_percentage": 0.2323361489833042,
+        "month_12_retention_percentage": 0.168216438484183
+    },
+    "methodology": [
+        "Only delivered orders are included.",
+        "Customer identity uses customer_unique_id.",
+        "Cohorts are based on the month of first delivered purchase.",
+        "Retention measures a customer's observed purchase activity in a later calendar month.",
+        "Cohorts without enough observation time are excluded from applicable milestone averages."
+    ],
+    "limitations": [
+        "The dataset ends in August 2018.",
+        "Customers may have purchased outside the observation period.",
+        "One-time customers are not automatically classified as churned.",
+        "Observed retention is not proof of permanent customer loss.",
+        "The dataset has a low observed repeat-purchase rate, which may limit supervised churn modelling."
+    ]
+}

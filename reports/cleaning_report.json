@@ -1,0 +1,151 @@
+[
+    {
+        "file_name": "olist_customers_dataset.csv",
+        "original_rows": 99441,
+        "processed_rows": 99441,
+        "columns": 5,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 0,
+        "date_conversions": {},
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_customers_dataset.csv"
+    },
+    {
+        "file_name": "olist_geolocation_dataset.csv",
+        "original_rows": 1000163,
+        "processed_rows": 738332,
+        "columns": 5,
+        "duplicate_rows_removed": 261831,
+        "remaining_missing_cells": 0,
+        "date_conversions": {},
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_geolocation_dataset.csv"
+    },
+    {
+        "file_name": "olist_order_items_dataset.csv",
+        "original_rows": 112650,
+        "processed_rows": 112650,
+        "columns": 7,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 0,
+        "date_conversions": {
+            "shipping_limit_date": {
+                "missing_before": 0,
+                "missing_after": 0,
+                "newly_unparseable": 0
+            }
+        },
+        "numeric_warnings": {
+            "negative_price_rows": 0,
+            "negative_freight_rows": 0
+        },
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_order_items_dataset.csv"
+    },
+    {
+        "file_name": "olist_order_payments_dataset.csv",
+        "original_rows": 103886,
+        "processed_rows": 103886,
+        "columns": 5,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 0,
+        "date_conversions": {},
+        "numeric_warnings": {
+            "negative_payment_rows": 0
+        },
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_order_payments_dataset.csv"
+    },
+    {
+        "file_name": "olist_order_reviews_dataset.csv",
+        "original_rows": 99224,
+        "processed_rows": 99224,
+        "columns": 7,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 145903,
+        "date_conversions": {
+            "review_creation_date": {
+                "missing_before": 0,
+                "missing_after": 0,
+                "newly_unparseable": 0
+            },
+            "review_answer_timestamp": {
+                "missing_before": 0,
+                "missing_after": 0,
+                "newly_unparseable": 0
+            }
+        },
+        "numeric_warnings": {
+            "review_scores_outside_1_to_5": 0
+        },
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_order_reviews_dataset.csv"
+    },
+    {
+        "file_name": "olist_orders_dataset.csv",
+        "original_rows": 99441,
+        "processed_rows": 99441,
+        "columns": 8,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 4908,
+        "date_conversions": {
+            "order_purchase_timestamp": {
+                "missing_before": 0,
+                "missing_after": 0,
+                "newly_unparseable": 0
+            },
+            "order_approved_at": {
+                "missing_before": 160,
+                "missing_after": 160,
+                "newly_unparseable": 0
+            },
+            "order_delivered_carrier_date": {
+                "missing_before": 1783,
+                "missing_after": 1783,
+                "newly_unparseable": 0
+            },
+            "order_delivered_customer_date": {
+                "missing_before": 2965,
+                "missing_after": 2965,
+                "newly_unparseable": 0
+            },
+            "order_estimated_delivery_date": {
+                "missing_before": 0,
+                "missing_after": 0,
+                "newly_unparseable": 0
+            }
+        },
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_orders_dataset.csv"
+    },
+    {
+        "file_name": "olist_products_dataset.csv",
+        "original_rows": 32951,
+        "processed_rows": 32951,
+        "columns": 9,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 2448,
+        "date_conversions": {},
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_products_dataset.csv"
+    },
+    {
+        "file_name": "olist_sellers_dataset.csv",
+        "original_rows": 3095,
+        "processed_rows": 3095,
+        "columns": 4,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 0,
+        "date_conversions": {},
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\olist_sellers_dataset.csv"
+    },
+    {
+        "file_name": "product_category_name_translation.csv",
+        "original_rows": 71,
+        "processed_rows": 71,
+        "columns": 2,
+        "duplicate_rows_removed": 0,
+        "remaining_missing_cells": 0,
+        "date_conversions": {},
+        "numeric_warnings": {},
+        "output_file": "C:\\Users\\HP\\Downloads\\Shoplytics-AI\\data\\processed\\product_category_name_translation.csv"
+    }
+]

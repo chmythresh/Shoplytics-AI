@@ -1,0 +1,79 @@
+{
+    "primary_key_checks": {
+        "customers.customer_id": true,
+        "customers.customer_unique_id": false,
+        "orders.order_id": true,
+        "products.product_id": true,
+        "sellers.seller_id": true
+    },
+    "geolocation": {
+        "total_rows": 1000163,
+        "exact_duplicate_rows": 261831,
+        "duplicate_zip_rows_beyond_first": 981148,
+        "unique_zip_codes": 19015,
+        "rows_with_repeated_zip_codes": 999120
+    },
+    "order_status": {
+        "approved": {
+            "total_orders": 2,
+            "missing_order_approved_at": 0,
+            "missing_order_delivered_carrier_date": 2,
+            "missing_order_delivered_customer_date": 2
+        },
+        "canceled": {
+            "total_orders": 625,
+            "missing_order_approved_at": 141,
+            "missing_order_delivered_carrier_date": 550,
+            "missing_order_delivered_customer_date": 619
+        },
+        "created": {
+            "total_orders": 5,
+            "missing_order_approved_at": 5,
+            "missing_order_delivered_carrier_date": 5,
+            "missing_order_delivered_customer_date": 5
+        },
+        "delivered": {
+            "total_orders": 96478,
+            "missing_order_approved_at": 14,
+            "missing_order_delivered_carrier_date": 2,
+            "missing_order_delivered_customer_date": 8
+        },
+        "invoiced": {
+            "total_orders": 314,
+            "missing_order_approved_at": 0,
+            "missing_order_delivered_carrier_date": 314,
+            "missing_order_delivered_customer_date": 314
+        },
+        "processing": {
+            "total_orders": 301,
+            "missing_order_approved_at": 0,
+            "missing_order_delivered_carrier_date": 301,
+            "missing_order_delivered_customer_date": 301
+        },
+        "shipped": {
+            "total_orders": 1107,
+            "missing_order_approved_at": 0,
+            "missing_order_delivered_carrier_date": 0,
+            "missing_order_delivered_customer_date": 1107
+        },
+        "unavailable": {
+            "total_orders": 609,
+            "missing_order_approved_at": 0,
+            "missing_order_delivered_carrier_date": 609,
+            "missing_order_delivered_customer_date": 609
+        }
+    },
+    "relationship_checks": {
+        "orders_without_customer": 0,
+        "items_without_order": 0,
+        "items_without_product": 0,
+        "items_without_seller": 0,
+        "payments_without_order": 0,
+        "reviews_without_order": 0
+    },
+    "cardinality": {
+        "orders_with_multiple_items": 9803,
+        "orders_with_multiple_payment_records": 2961,
+        "orders_with_multiple_review_records": 547
+    }
+}

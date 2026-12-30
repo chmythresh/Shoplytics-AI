@@ -1,0 +1,53 @@
+{
+    "project": "Shoplytics AI",
+    "task": "Predict repeat delivered purchase within 90 days",
+    "training_rows": 60256,
+    "testing_rows": 15064,
+    "feature_count": 15,
+    "positive_training_rate": 0.021093335103558153,
+    "positive_testing_rate": 0.0161311736590547,
+    "evaluation_threshold": 0.5,
+    "model_selection_metric": "PR-AUC / Average Precision",
+    "models": [
+        {
+            "model": "Majority Baseline",
+            "accuracy": 0.9838688263409453,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "pr_auc_average_precision": 0.0161311736590547,
+            "roc_auc": 0.5,
+            "true_negatives": 14821,
+            "false_positives": 0,
+            "false_negatives": 243,
+            "true_positives": 0
+        },
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.5099575146043548,
+            "precision": 0.017960837272113436,
+            "recall": 0.5473251028806584,
+            "f1_score": 0.03478033472803347,
+            "pr_auc_average_precision": 0.021533506911433607,
+            "roc_auc": 0.5448494697908067,
+            "true_negatives": 7549,
+            "false_positives": 7272,
+            "false_negatives": 110,
+            "true_positives": 133
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.8865507169410515,
+            "precision": 0.017127799736495388,
+            "recall": 0.10699588477366255,
+            "f1_score": 0.029528676888131742,
+            "pr_auc_average_precision": 0.018717536849285885,
+            "roc_auc": 0.5338124110961451,
+            "true_negatives": 13329,
+            "false_positives": 1492,
+            "false_negatives": 217,
+            "true_positives": 26
+        }
+    ],
+    "caution": "Initial exploratory evaluation on one chronological holdout. Results are not a guarantee of future performance."
+}

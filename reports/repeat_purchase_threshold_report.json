@@ -1,0 +1,13 @@
+{
+    "method": "Chronological validation within training data",
+    "fit_rows": 48204,
+    "validation_rows": 12052,
+    "fit_positive_rate": 0.020828147041739273,
+    "validation_positive_rate": 0.02215399933620976,
+    "selected_threshold": 0.5,
+    "validation_precision": 0.02594843159796354,
+    "validation_recall": 0.5917602996254682,
+    "validation_f1": 0.04971680302076778,
+    "predicted_positive": 6089,
+    "selection_method": "Highest validation F1; precision breaks ties"
+}
