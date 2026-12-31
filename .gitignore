@@ -8,3 +8,12 @@ data/processed/*.csv
 data/processed/*.parquet
 .vscode/
 .idea/
+# Raw dataset
+data/raw/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
